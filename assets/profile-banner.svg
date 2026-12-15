@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#171a23"/><stop offset=".48" stop-color="#07132e"/><stop offset="1" stop-color="#36312e"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#b89d62" stop-opacity=".25"/><stop offset="1" stop-color="#b89d62" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1584" height="396" fill="url(#bg)"/>
+<circle cx="190" cy="210" r="260" fill="url(#glow)"/>
+<g fill="none" stroke="#c8ad70" opacity=".5"><circle cx="245" cy="410" r="200"/><circle cx="245" cy="410" r="250"/><circle cx="245" cy="410" r="310"/><circle cx="245" cy="410" r="360"/></g>
+<g fill="none" stroke="#d7bd7c" stroke-width="3" opacity=".85"><circle cx="245" cy="410" r="164"/></g>
+<g fill="#e4d3a0" stroke="#7f704d" stroke-width="3"><circle cx="147" cy="138" r="8"/><circle cx="274" cy="181" r="8"/><circle cx="400" cy="230" r="7"/><circle cx="478" cy="293" r="7"/><circle cx="57" cy="239" r="7"/></g>
+<path d="M470 65h55" stroke="#d9bd78" stroke-width="4"/>
+<text x="470" y="100" fill="#e7d7a8" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">BUILD  •  AUTOMATE  •  INNOVATE</text>
+<text x="470" y="169" fill="#f7f8fc" font-family="Arial,sans-serif" font-size="56" font-weight="700">Turning Ideas Into Impact.</text>
+<path d="M470 200h120" stroke="#d9bd78" stroke-width="2"/>
+<text x="470" y="244" fill="#d9dfed" font-family="Arial,sans-serif" font-size="23">AI Agents  ·  API Development  ·  Automation  ·  Product Engineering</text>
+<g stroke="#d6c18b" stroke-opacity=".35" fill="none" stroke-width="1.2">
+<path d="M1255 62L1386 52 1559 47 1428 164 1250 175 1337 303 1444 348 1500 265 1376 282 1255 62 1428 164 1559 47 1500 265 1386 52 1337 303 1428 164 1444 348 1376 282 1559 47 1250 175 1386 52 1500 265 1337 303"/>
+</g>
+<g fill="#e6d5a0" stroke="#756747" stroke-width="2"><circle cx="1255" cy="62" r="9"/><circle cx="1386" cy="52" r="8"/><circle cx="1559" cy="47" r="8"/><circle cx="1428" cy="164" r="8"/><circle cx="1250" cy="175" r="8"/><circle cx="1337" cy="303" r="8"/><circle cx="1444" cy="348" r="7"/><circle cx="1500" cy="265" r="7"/><circle cx="1376" cy="282" r="7"/></g>
+<rect x="1" y="1" width="1582" height="394" fill="none" stroke="#cbb274" stroke-opacity=".5"/>
+</svg>
