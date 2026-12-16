@@ -1,57 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Shivang Sinha | Software Engineer and AI Builder</title>
-<desc id="desc">A futuristic animated navy and cyan profile header about backend engineering, full-stack products, AI agents and automation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+<title id="title">Shivang Sinha | Engineering systems that connect ideas to impact</title>
+<desc id="desc">Animated futuristic profile header with portrait, glowing data pathways, moving particles, orbital AI network, and a live-style terminal line.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070D1C"/><stop offset=".55" stop-color="#0B1933"/><stop offset="1" stop-color="#101D2C"/></linearGradient>
-  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42E8D5"/><stop offset=".55" stop-color="#71A8FF"/><stop offset="1" stop-color="#D8C18A"/></linearGradient>
-  <radialGradient id="halo"><stop stop-color="#2CD9CB" stop-opacity=".2"/><stop offset="1" stop-color="#2CD9CB" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8DA9C8" stroke-opacity=".09" stroke-width="1"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <clipPath id="round"><rect x="35" y="38" width="190" height="284" rx="24"/></clipPath>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060B18"/><stop offset=".52" stop-color="#0A1933"/><stop offset="1" stop-color="#101C2B"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#48E4D2"/><stop offset=".52" stop-color="#709CFF"/><stop offset="1" stop-color="#D8C18A"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#39DCCB" stop-opacity=".22"/><stop offset="1" stop-color="#39DCCB" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9AB4D3" stroke-opacity=".075"/></pattern>
+ <filter id="blurGlow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="portrait"><rect x="38" y="42" width="220" height="336" rx="24"/></clipPath>
 </defs>
 <style>
-  .pulse{animation:pulse 3s ease-in-out infinite;transform-origin:center}
-  .float{animation:float 6s ease-in-out infinite}
-  .orbit{animation:spin 24s linear infinite;transform-origin:1010px 180px}
-  .scan{animation:scan 5s ease-in-out infinite}
-  .blink{animation:blink 1s steps(2,end) infinite}
-  .glowline{animation:glow 3.5s ease-in-out infinite}
-  @keyframes pulse{0%,100%{opacity:.35;transform:scale(.88)}50%{opacity:1;transform:scale(1.16)}}
-  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  @keyframes scan{0%,100%{transform:translateX(-300px);opacity:0}20%,80%{opacity:.8}50%{transform:translateX(1100px)}}
-  @keyframes blink{50%{opacity:0}}
-  @keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}
+ .orbit{transform-origin:1110px 210px;animation:orbit 28s linear infinite}
+ .orbit2{transform-origin:1110px 210px;animation:orbit 19s linear infinite reverse}
+ .float{animation:float 5s ease-in-out infinite}
+ .float2{animation:float 7s ease-in-out infinite reverse}
+ .pulse{animation:pulse 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .beam{animation:beam 6s ease-in-out infinite}
+ .dash{stroke-dasharray:8 16;animation:dash 13s linear infinite}
+ .type{animation:type 7s steps(34,end) infinite}
+ .cursor{animation:cursor 1s steps(2,end) infinite}
+ .flicker{animation:flicker 4s ease-in-out infinite}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+ @keyframes pulse{0%,100%{opacity:.35;transform:scale(.78)}50%{opacity:1;transform:scale(1.3)}}
+ @keyframes beam{0%,100%{transform:translateX(-240px);opacity:0}12%,85%{opacity:.7}55%{transform:translateX(1400px)}}
+ @keyframes dash{to{stroke-dashoffset:-320}}
+ @keyframes type{0%,10%{width:0}48%,80%{width:390px}100%{width:0}}
+ @keyframes cursor{50%{opacity:0}}
+ @keyframes flicker{0%,100%{opacity:.55}50%{opacity:1}}
 </style>
-<rect width="1200" height="360" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="360" rx="22" fill="url(#grid)"/>
-<circle cx="1020" cy="176" r="250" fill="url(#halo)"/>
-<g clip-path="url(#round)">
-  <image href="profile-photo.webp" x="35" y="38" width="190" height="284" preserveAspectRatio="xMidYMid slice"/>
-  <rect x="35" y="38" width="190" height="284" fill="none" stroke="#49DCCF" stroke-opacity=".7" stroke-width="2"/>
+<rect width="1400" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1400" height="420" rx="24" fill="url(#grid)"/>
+<circle cx="1110" cy="210" r="285" fill="url(#aura)"/>
+<g clip-path="url(#portrait)">
+ <image href="profile-photo.webp" x="38" y="42" width="220" height="336" preserveAspectRatio="xMidYMid slice"/>
+ <rect x="38" y="42" width="220" height="336" fill="#081326" opacity=".08"/>
 </g>
-<rect x="258" y="42" width="3" height="275" rx="2" fill="url(#neon)" opacity=".8"/>
-<text x="300" y="78" fill="#5CE4D5" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">BUILD  /  AUTOMATE  /  INNOVATE</text>
-<text x="296" y="148" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="53" font-weight="700">Hi, I'm Shivang.</text>
-<rect x="300" y="169" width="420" height="2" fill="url(#neon)" class="glowline"/>
-<text x="300" y="211" fill="#C8D5E8" font-family="Arial,sans-serif" font-size="22">I engineer APIs, full-stack products</text>
-<text x="300" y="243" fill="#C8D5E8" font-family="Arial,sans-serif" font-size="22">and AI-powered workflows.</text>
-<text x="300" y="292" fill="#80A0C4" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.5">BACKEND SYSTEMS  ·  AI AGENTS  ·  PRODUCT ENGINEERING</text>
-<rect x="300" y="310" width="8" height="18" fill="#54E5D6" class="blink"/>
-<g fill="none" stroke="url(#neon)" stroke-opacity=".5">
-  <circle cx="1010" cy="180" r="118" stroke-dasharray="3 10"/>
-  <circle cx="1010" cy="180" r="84" stroke-dasharray="1 8"/>
-  <path d="M895 180H1125M1010 65V295M928 98L1092 262M1092 98L928 262"/>
+<rect x="38" y="42" width="220" height="336" rx="24" fill="none" stroke="url(#edge)" stroke-width="2"/>
+<path d="M52 64h32M52 64v32M244 64h-32M244 64v32M52 356h32M52 356v-32M244 356h-32M244 356v-32" fill="none" stroke="#62E7D8" stroke-width="2" opacity=".85"/>
+<path d="M282 52V368" stroke="url(#edge)" stroke-width="2" opacity=".8"/>
+<text x="326" y="82" fill="#62E7D8" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">BUILD  /  AUTOMATE  /  INNOVATE</text>
+<text x="322" y="157" fill="#F3F6FF" font-family="Arial,sans-serif" font-size="58" font-weight="700">Hi, I'm Shivang.</text>
+<path d="M326 179H825" stroke="url(#edge)" stroke-width="2" class="flicker"/>
+<text x="326" y="225" fill="#D1DCEC" font-family="Arial,sans-serif" font-size="24">I build the systems behind useful products.</text>
+<text x="326" y="264" fill="#8FA7C8" font-family="Arial,sans-serif" font-size="17" letter-spacing="1">BACKEND ENGINEERING  ·  FULL-STACK PRODUCTS  ·  APPLIED AI</text>
+<rect x="326" y="298" width="420" height="38" rx="8" fill="#071120" stroke="#31506C" stroke-opacity=".8"/>
+<circle cx="344" cy="317" r="4" fill="#61E5D6"/><circle cx="359" cy="317" r="4" fill="#D8C18A"/><circle cx="374" cy="317" r="4" fill="#759DFF"/>
+<text x="391" y="322" fill="#7FE7DA" font-family="monospace" font-size="13">currently_building: </text>
+<text x="535" y="322" fill="#E8EEF8" font-family="monospace" font-size="13">AI + SaaS</text>
+<rect x="326" y="345" width="330" height="2" fill="#243B56"/>
+<rect x="326" y="345" width="330" height="2" fill="url(#edge)" class="dash"/>
+<g fill="none" stroke="url(#edge)" stroke-opacity=".42">
+ <circle cx="1110" cy="210" r="148" stroke-dasharray="3 10"/>
+ <circle cx="1110" cy="210" r="110" stroke-dasharray="1 8"/>
+ <circle cx="1110" cy="210" r="72"/>
+ <path d="M960 210H1260M1110 60V360M1004 104L1216 316M1216 104L1004 316"/>
 </g>
-<g class="orbit" fill="none" stroke="#5DE5D5" stroke-opacity=".55" stroke-width="1.5">
-  <ellipse cx="1010" cy="180" rx="145" ry="48"/>
-  <ellipse cx="1010" cy="180" rx="145" ry="48" transform="rotate(60 1010 180)"/>
-  <ellipse cx="1010" cy="180" rx="145" ry="48" transform="rotate(120 1010 180)"/>
+<g class="orbit" fill="none" stroke="#55E2D3" stroke-width="1.5" stroke-opacity=".72">
+ <ellipse cx="1110" cy="210" rx="176" ry="55"/>
+ <ellipse cx="1110" cy="210" rx="176" ry="55" transform="rotate(60 1110 210)"/>
 </g>
-<g fill="#62E9D8" filter="url(#glow)">
-  <circle class="pulse" cx="1010" cy="62" r="5"/><circle class="pulse" cx="1128" cy="180" r="4"/><circle class="pulse" cx="1010" cy="298" r="5"/><circle class="pulse" cx="892" cy="180" r="4"/>
+<g class="orbit2" fill="none" stroke="#D8C18A" stroke-width="1" stroke-opacity=".55">
+ <ellipse cx="1110" cy="210" rx="138" ry="92"/>
+ <ellipse cx="1110" cy="210" rx="138" ry="92" transform="rotate(90 1110 210)"/>
 </g>
-<g class="float" fill="#D8C18A" opacity=".9"><circle cx="1100" cy="92" r="3"/><circle cx="920" cy="265" r="3"/><circle cx="1090" cy="270" r="3"/></g>
-<rect class="scan" x="0" y="0" width="95" height="360" fill="#8CF5E9" opacity=".06"/>
-<rect x="1" y="1" width="1198" height="358" rx="21" fill="none" stroke="#70CFC8" stroke-opacity=".32"/>
+<g fill="#62E9D8" filter="url(#blurGlow)">
+ <circle class="pulse" cx="1110" cy="62" r="5"/><circle class="pulse" cx="1258" cy="210" r="5"/><circle class="pulse" cx="1110" cy="358" r="5"/><circle class="pulse" cx="962" cy="210" r="5"/>
+</g>
+<g class="float" fill="#D8C18A"><circle cx="1000" cy="90" r="4"/><circle cx="1220" cy="330" r="4"/><circle cx="1260" cy="110" r="3"/></g>
+<g class="float2" fill="#70A7FF"><circle cx="1000" cy="330" r="4"/><circle cx="1215" cy="88" r="3"/><circle cx="1310" cy="210" r="3"/></g>
+<path class="beam" d="M0 0V420" stroke="#7CF5E8" stroke-width="90" opacity=".07"/>
+<rect x="1" y="1" width="1398" height="418" rx="23" fill="none" stroke="#76D8D0" stroke-opacity=".32"/>
 </svg>
