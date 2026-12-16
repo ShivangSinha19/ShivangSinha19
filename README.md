@@ -25,7 +25,7 @@ I'm especially interested in AI agents and practical AI systems, not just as dem
 - **AI automation:** Developing agent workflows, RAG applications, and AI-assisted onboarding processes.
 - **Continuous learning:** Improving system design, cloud deployment, and the craft of writing maintainable software.
 
-## Work in progress and product contributions
+## Product work
 
 | Product | My contribution |
 |---|---|
@@ -33,9 +33,13 @@ I'm especially interested in AI agents and practical AI systems, not just as dem
 | **Upstars Website** | Frontend and backend development, responsive experience, and usability improvements. |
 | **GICA Website** | Website section development, responsive layouts, and interaction improvements. |
 
-## Selected projects
+## Selected engineering projects
 
-### AI and agentic systems
+<div align="center">
+<img src="assets/project-showcase.svg" width="100%" alt="Animated overview of selected engineering projects" />
+</div>
+
+### AI, agents and intelligent workflows
 
 **[Multi-Agent AI Research Assistant](https://github.com/ShivangSinha19/Multi-Agent-AI-Research-Assistant)**  
 An agent-based research workflow focused on retrieval, orchestration, and API integration.  
