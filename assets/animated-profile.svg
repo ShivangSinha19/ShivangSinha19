@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Shivang Sinha | Software Engineer and AI Builder</title>
+<desc id="desc">A futuristic animated navy and cyan profile header about backend engineering, full-stack products, AI agents and automation.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070D1C"/><stop offset=".55" stop-color="#0B1933"/><stop offset="1" stop-color="#101D2C"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42E8D5"/><stop offset=".55" stop-color="#71A8FF"/><stop offset="1" stop-color="#D8C18A"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#2CD9CB" stop-opacity=".2"/><stop offset="1" stop-color="#2CD9CB" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8DA9C8" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="round"><rect x="35" y="38" width="190" height="284" rx="24"/></clipPath>
+</defs>
+<style>
+  .pulse{animation:pulse 3s ease-in-out infinite;transform-origin:center}
+  .float{animation:float 6s ease-in-out infinite}
+  .orbit{animation:spin 24s linear infinite;transform-origin:1010px 180px}
+  .scan{animation:scan 5s ease-in-out infinite}
+  .blink{animation:blink 1s steps(2,end) infinite}
+  .glowline{animation:glow 3.5s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.35;transform:scale(.88)}50%{opacity:1;transform:scale(1.16)}}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes scan{0%,100%{transform:translateX(-300px);opacity:0}20%,80%{opacity:.8}50%{transform:translateX(1100px)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}
+</style>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<circle cx="1020" cy="176" r="250" fill="url(#halo)"/>
+<g clip-path="url(#round)">
+  <image href="profile-photo.webp" x="35" y="38" width="190" height="284" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="35" y="38" width="190" height="284" fill="none" stroke="#49DCCF" stroke-opacity=".7" stroke-width="2"/>
+</g>
+<rect x="258" y="42" width="3" height="275" rx="2" fill="url(#neon)" opacity=".8"/>
+<text x="300" y="78" fill="#5CE4D5" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">BUILD  /  AUTOMATE  /  INNOVATE</text>
+<text x="296" y="148" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="53" font-weight="700">Hi, I'm Shivang.</text>
+<rect x="300" y="169" width="420" height="2" fill="url(#neon)" class="glowline"/>
+<text x="300" y="211" fill="#C8D5E8" font-family="Arial,sans-serif" font-size="22">I engineer APIs, full-stack products</text>
+<text x="300" y="243" fill="#C8D5E8" font-family="Arial,sans-serif" font-size="22">and AI-powered workflows.</text>
+<text x="300" y="292" fill="#80A0C4" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.5">BACKEND SYSTEMS  ·  AI AGENTS  ·  PRODUCT ENGINEERING</text>
+<rect x="300" y="310" width="8" height="18" fill="#54E5D6" class="blink"/>
+<g fill="none" stroke="url(#neon)" stroke-opacity=".5">
+  <circle cx="1010" cy="180" r="118" stroke-dasharray="3 10"/>
+  <circle cx="1010" cy="180" r="84" stroke-dasharray="1 8"/>
+  <path d="M895 180H1125M1010 65V295M928 98L1092 262M1092 98L928 262"/>
+</g>
+<g class="orbit" fill="none" stroke="#5DE5D5" stroke-opacity=".55" stroke-width="1.5">
+  <ellipse cx="1010" cy="180" rx="145" ry="48"/>
+  <ellipse cx="1010" cy="180" rx="145" ry="48" transform="rotate(60 1010 180)"/>
+  <ellipse cx="1010" cy="180" rx="145" ry="48" transform="rotate(120 1010 180)"/>
+</g>
+<g fill="#62E9D8" filter="url(#glow)">
+  <circle class="pulse" cx="1010" cy="62" r="5"/><circle class="pulse" cx="1128" cy="180" r="4"/><circle class="pulse" cx="1010" cy="298" r="5"/><circle class="pulse" cx="892" cy="180" r="4"/>
+</g>
+<g class="float" fill="#D8C18A" opacity=".9"><circle cx="1100" cy="92" r="3"/><circle cx="920" cy="265" r="3"/><circle cx="1090" cy="270" r="3"/></g>
+<rect class="scan" x="0" y="0" width="95" height="360" fill="#8CF5E9" opacity=".06"/>
+<rect x="1" y="1" width="1198" height="358" rx="21" fill="none" stroke="#70CFC8" stroke-opacity=".32"/>
+</svg>
