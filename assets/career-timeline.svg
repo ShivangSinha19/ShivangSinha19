@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Shivang Sinha career timeline</title>
+<desc id="desc">Career timeline showing AI and Cloud Computing internship at SuprMentr Technologies from January to May 2026, followed by AI Agent and API Development internship at Upstars Softech from October 2026 to present.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101F"/><stop offset="1" stop-color="#10213A"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D8C18A"/><stop offset=".52" stop-color="#6E9FFF"/><stop offset="1" stop-color="#52E2D2"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+ .pulse{animation:pulse 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .dash{stroke-dasharray:7 12;animation:dash 12s linear infinite}
+ .float{animation:float 5s ease-in-out infinite}
+ @keyframes pulse{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}
+ @keyframes dash{to{stroke-dashoffset:-300}}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+</style>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+<g opacity=".09" stroke="#9BB8D6"><path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M100 0V340M200 0V340M300 0V340M400 0V340M500 0V340M600 0V340M700 0V340M800 0V340M900 0V340M1000 0V340M1100 0V340"/></g>
+<text x="52" y="54" fill="#62E5D6" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">CAREER TIMELINE</text>
+<text x="52" y="88" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="25" font-weight="700">From cloud foundations to AI-powered product engineering</text>
+<path d="M145 171H1055" stroke="#29445E" stroke-width="5" stroke-linecap="round"/>
+<path d="M145 171H1055" stroke="url(#line)" stroke-width="3" stroke-linecap="round" class="dash"/>
+<circle cx="315" cy="171" r="13" fill="#D8C18A" filter="url(#glow)" class="pulse"/>
+<circle cx="885" cy="171" r="13" fill="#52E2D2" filter="url(#glow)" class="pulse"/>
+<path d="M315 158V132M885 158V132" stroke="#8AA6C8" stroke-width="1.5"/>
+<g class="float">
+ <rect x="70" y="105" width="490" height="1" fill="#D8C18A" opacity=".35"/>
+ <text x="78" y="124" fill="#D8C18A" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">JAN 2026 — MAY 2026</text>
+ <text x="78" y="222" fill="#F0F4FC" font-family="Arial,sans-serif" font-size="21" font-weight="700">SuprMentr Technologies</text>
+ <text x="78" y="249" fill="#D5DFEE" font-family="Arial,sans-serif" font-size="15">AI &amp; Cloud Computing Intern</text>
+ <text x="78" y="280" fill="#8FA8C6" font-family="Arial,sans-serif" font-size="13">Backend APIs · AI automation · RAG · Cloud</text>
+</g>
+<g class="float">
+ <rect x="640" y="105" width="490" height="1" fill="#52E2D2" opacity=".35"/>
+ <text x="650" y="124" fill="#62E5D6" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">OCT 2026 — PRESENT</text>
+ <text x="650" y="222" fill="#F0F4FC" font-family="Arial,sans-serif" font-size="21" font-weight="700">Upstars Softech Pvt Ltd</text>
+ <text x="650" y="249" fill="#D5DFEE" font-family="Arial,sans-serif" font-size="15">AI Agent &amp; API Development Intern</text>
+ <text x="650" y="280" fill="#8FA8C6" font-family="Arial,sans-serif" font-size="13">AI agents · FastAPI · SaaS workflows · PostgreSQL</text>
+</g>
+<text x="52" y="322" fill="#708AA9" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">LEARNING → BUILDING → SHIPPING</text>
+<rect x="1" y="1" width="1198" height="338" rx="19" fill="none" stroke="#5ADCCD" stroke-opacity=".28"/>
+</svg>
