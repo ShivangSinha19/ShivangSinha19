@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">Shivang Sinha | Software Engineer</title>
+<desc id="desc">Animated futuristic introduction highlighting backend engineering, full-stack products and applied AI.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101F"/><stop offset=".55" stop-color="#0A1933"/><stop offset="1" stop-color="#101C2B"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#48E4D2"/><stop offset=".52" stop-color="#709CFF"/><stop offset="1" stop-color="#D8C18A"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#39DCCB" stop-opacity=".22"/><stop offset="1" stop-color="#39DCCB" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9AB4D3" stroke-opacity=".075"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+ .orbit{transform-origin:810px 170px;animation:orbit 26s linear infinite}
+ .orbit2{transform-origin:810px 170px;animation:orbit 18s linear infinite reverse}
+ .float{animation:float 5s ease-in-out infinite}
+ .pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .beam{animation:beam 7s ease-in-out infinite}
+ .dash{stroke-dasharray:8 14;animation:dash 12s linear infinite}
+ .flicker{animation:flicker 3s ease-in-out infinite}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+ @keyframes pulse{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}
+ @keyframes beam{0%,100%{transform:translateX(-180px);opacity:0}15%,80%{opacity:.65}55%{transform:translateX(1050px)}}
+ @keyframes dash{to{stroke-dashoffset:-300}}
+ @keyframes flicker{0%,100%{opacity:.4}50%{opacity:1}}
+</style>
+<rect width="1000" height="340" rx="22" fill="url(#bg)"/>
+<rect width="1000" height="340" rx="22" fill="url(#grid)"/>
+<circle cx="810" cy="170" r="230" fill="url(#aura)"/>
+<text x="54" y="62" fill="#62E5D6" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">BUILD  /  AUTOMATE  /  INNOVATE</text>
+<text x="50" y="132" fill="#F3F6FF" font-family="Arial,sans-serif" font-size="48" font-weight="700">Hi, I'm Shivang.</text>
+<path d="M54 154H480" stroke="url(#edge)" stroke-width="2" class="flicker"/>
+<text x="54" y="198" fill="#D1DCEC" font-family="Arial,sans-serif" font-size="21">I build the systems behind</text>
+<text x="54" y="228" fill="#D1DCEC" font-family="Arial,sans-serif" font-size="21">useful products.</text>
+<text x="54" y="268" fill="#8FA7C8" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">BACKEND ENGINEERING  ·  FULL-STACK  ·  APPLIED AI</text>
+<rect x="54" y="292" width="350" height="28" rx="7" fill="#071120" stroke="#31506C"/>
+<circle cx="69" cy="306" r="3.5" fill="#61E5D6"/><circle cx="82" cy="306" r="3.5" fill="#D8C18A"/><circle cx="95" cy="306" r="3.5" fill="#759DFF"/>
+<text x="111" y="310" fill="#7FE7DA" font-family="monospace" font-size="11">currently_building: AI + SaaS</text>
+<g fill="none" stroke="url(#edge)" stroke-opacity=".48">
+ <circle cx="810" cy="170" r="130" stroke-dasharray="3 10"/>
+ <circle cx="810" cy="170" r="88" stroke-dasharray="1 8"/>
+ <path d="M670 170H950M810 30V310M711 71L909 269M909 71L711 269"/>
+</g>
+<g class="orbit" fill="none" stroke="#55E2D3" stroke-width="1.5" stroke-opacity=".75"><ellipse cx="810" cy="170" rx="156" ry="48"/><ellipse cx="810" cy="170" rx="156" ry="48" transform="rotate(60 810 170)"/></g>
+<g class="orbit2" fill="none" stroke="#D8C18A" stroke-width="1" stroke-opacity=".65"><ellipse cx="810" cy="170" rx="125" ry="80"/><ellipse cx="810" cy="170" rx="125" ry="80" transform="rotate(90 810 170)"/></g>
+<g fill="#62E9D8" filter="url(#glow)"><circle class="pulse" cx="810" cy="40" r="5"/><circle class="pulse" cx="940" cy="170" r="4"/><circle class="pulse" cx="810" cy="300" r="5"/><circle class="pulse" cx="680" cy="170" r="4"/></g>
+<g class="float" fill="#D8C18A"><circle cx="720" cy="72" r="3"/><circle cx="914" cy="265" r="3"/><circle cx="920" cy="82" r="3"/></g>
+<path class="beam" d="M0 0V340" stroke="#7CF5E8" stroke-width="75" opacity=".055"/>
+<rect x="1" y="1" width="998" height="338" rx="21" fill="none" stroke="#76D8D0" stroke-opacity=".32"/>
+</svg>
