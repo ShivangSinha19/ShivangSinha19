@@ -1,63 +1,65 @@
 <div align="center">
 
-<img src="assets/profile-photo.webp" width="160" alt="Shivang Sinha" />
+<img src="assets/animated-profile.svg" width="100%" alt="Shivang Sinha | Backend engineering, full-stack products and AI workflows" />
 
-# Shivang Sinha
-
-**Software Engineer · Backend & Full-Stack Development · AI Applications**
-
-Bengaluru, India
-
-[Portfolio](https://shivang-sinha-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shivang-sinha-cse/) · [GitHub](https://github.com/ShivangSinha19)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-0B1933?style=flat-square&logo=vercel&logoColor=61E6D8)](https://shivang-sinha-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0B1933?style=flat-square&logo=linkedin&logoColor=61E6D8)](https://www.linkedin.com/in/shivang-sinha-cse/)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-0B1933?style=flat-square&logo=microsoftoutlook&logoColor=D8C18A)](mailto:shivangsinha.88@outlook.com)
 
 </div>
 
 ---
 
-I’m a Computer Science graduate interested in building useful software, from backend APIs and full-stack products to AI-powered tools. I enjoy working across the stack, understanding how systems fit together, and turning practical problems into working features.
+## The person behind the commits
 
-### What I'm working on
+I'm a Computer Science graduate based in Bengaluru, India. I enjoy building software that connects the dots between a useful idea and a working product.
 
-- Building backend services and product features for an HRMS SaaS platform.
-- Developing AI agent workflows and API integrations.
-- Improving my skills in system design, cloud deployment, and reliable application development.
+My work sits at the intersection of **backend engineering, full-stack product development, and applied AI**. I like understanding how the pieces fit together: how an API is designed, how data moves through a system, how a user experiences a feature, and where automation can make a process better.
 
-### Selected work
+I'm especially interested in AI agents and practical AI systems, not just as demos, but as features that can work alongside real applications.
 
-**Product development**
+## Current focus
 
-- **Upstars HRMS SaaS**  
-  Working across frontend and backend features, employee workflows, imports, APIs, PostgreSQL, and AI-assisted onboarding.
+- **Product engineering:** Building features across the frontend and backend of an HRMS SaaS platform.
+- **Backend systems:** Designing REST APIs, working with PostgreSQL, authentication, integrations, and application workflows.
+- **AI automation:** Developing agent workflows, RAG applications, and AI-assisted onboarding processes.
+- **Continuous learning:** Improving system design, cloud deployment, and the craft of writing maintainable software.
 
-- **Upstars Website**  
-  Frontend and backend development, with attention to responsive layouts and user experience.
+## Work in progress and product contributions
 
-- **GICA Website**  
-  Contributed website sections, responsive layouts, and interaction improvements.
+| Product | My contribution |
+|---|---|
+| **Upstars HRMS SaaS** | Frontend and backend product development, employee workflows, imports, APIs, PostgreSQL, and AI-assisted onboarding automation. |
+| **Upstars Website** | Frontend and backend development, responsive experience, and usability improvements. |
+| **GICA Website** | Website section development, responsive layouts, and interaction improvements. |
 
-**Personal and technical projects**
+## Selected projects
 
-- [Multi-Agent AI Research Assistant](https://github.com/ShivangSinha19/Multi-Agent-AI-Research-Assistant)  
-  A research workflow built around agents, retrieval, and API orchestration.  
-  Python · LangGraph · FastAPI
+### AI and agentic systems
 
-- [Smart Document Analyzer](https://github.com/ShivangSinha19/smart_document_analyzer)  
-  A RAG application for document understanding and semantic retrieval.  
-  Python · LangChain · FAISS
+**[Multi-Agent AI Research Assistant](https://github.com/ShivangSinha19/Multi-Agent-AI-Research-Assistant)**  
+An agent-based research workflow focused on retrieval, orchestration, and API integration.  
+Python · LangGraph · FastAPI
 
-- [AI Network Anomaly Detection](https://github.com/ShivangSinha19/AI-Network-Anomaly-Detection-Threat-Analysis-System)  
-  Exploring machine learning techniques for network anomaly and threat analysis.  
-  Python · Machine Learning
+**[Smart Document Analyzer](https://github.com/ShivangSinha19/smart_document_analyzer)**  
+A RAG application for document understanding and semantic retrieval.  
+Python · LangChain · FAISS
 
-- [AI CSV Importer](https://github.com/ShivangSinha19/Ai_CSV_Imp)  
-  An AI-assisted application for CSV data import and mapping.  
-  Next.js · TypeScript · Express · OpenAI API
+**[AI Network Anomaly Detection](https://github.com/ShivangSinha19/AI-Network-Anomaly-Detection-Threat-Analysis-System)**  
+A machine-learning project exploring network anomaly and threat analysis.  
+Python · Machine Learning
 
-- [Internet Banking System](https://github.com/ShivangSinha19/Internet-Banking-System)  
-  A Java and database-focused banking application.  
-  Java · MySQL · Hibernate
+**[AI CSV Importer](https://github.com/ShivangSinha19/Ai_CSV_Imp)**  
+An AI-assisted application for importing and mapping CSV data.  
+Next.js · TypeScript · Express · OpenAI API
 
-### Experience
+### Backend and application development
+
+**[Internet Banking System](https://github.com/ShivangSinha19/Internet-Banking-System)**  
+A Java-based banking application focused on core application and database concepts.  
+Java · MySQL · Hibernate
+
+## Experience
 
 **AI Agent & API Development Intern · Upstars Softech Pvt Ltd**  
 Working on AI agent workflows, onboarding automation, backend APIs, HRMS features, PostgreSQL, and cloud deployment.
@@ -65,16 +67,18 @@ Working on AI agent workflows, onboarding automation, backend APIs, HRMS feature
 **AI & Cloud Computing Intern · SuprMentr Technologies**  
 Worked on backend APIs, AI automation, RAG applications, and cloud deployment.
 
-### Tools I use
+## My toolkit
 
-- **Languages:** Java, Python, JavaScript, TypeScript, SQL, C
-- **Backend:** Node.js, Express, FastAPI, REST APIs
-- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
-- **AI:** LangChain, LangGraph, RAG, FAISS, OpenAI API
-- **Databases:** PostgreSQL, MySQL, MongoDB
-- **Cloud & tools:** AWS, Docker, Git, GitHub Actions, Postman
+| Area | Technologies |
+|---|---|
+| Languages | Java, Python, JavaScript, TypeScript, SQL, C |
+| Backend | Node.js, Express, FastAPI, REST APIs |
+| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
+| AI engineering | LangChain, LangGraph, RAG, FAISS, OpenAI API |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| Cloud and developer tools | AWS, Docker, Git, GitHub Actions, Postman |
 
-### Certifications
+## Learning milestones
 
 - NVIDIA · Building RAG Agents
 - IBM · Introduction to AI
@@ -85,6 +89,8 @@ Worked on backend APIs, AI automation, RAG applications, and cloud deployment.
 
 <div align="center">
 
-*Build · Automate · Innovate*
+**BUILD · AUTOMATE · INNOVATE**
+
+*I’m interested in the engineering behind the experience, and the experience behind the engineering.*
 
 </div>
