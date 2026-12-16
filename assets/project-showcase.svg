@@ -1,43 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101F"/><stop offset="1" stop-color="#10213A"/></linearGradient>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55E6D5"/><stop offset="1" stop-color="#7FA8FF"/></linearGradient>
- <filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Selected engineering projects</title><desc id="desc">Animated system map connecting AI agents, document retrieval, CSV automation and backend product engineering.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101F"/><stop offset="1" stop-color="#10213A"/></linearGradient><linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55E6D5"/><stop offset="1" stop-color="#7FA8FF"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <style>
- .node{animation:p 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
- .flow{stroke-dasharray:5 9;animation:d 12s linear infinite}
- @keyframes p{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
- @keyframes d{to{stroke-dashoffset:-280}}
+ .node{animation:p 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.flow{stroke-dasharray:6 10;animation:d 7s linear infinite}.card{animation:card 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.scan{animation:scan 8s ease-in-out infinite}.spark{animation:spark 3s ease-in-out infinite}
+ @keyframes p{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.35)}}@keyframes d{to{stroke-dashoffset:-320}}@keyframes card{0%,100%{stroke-opacity:.45}50%{stroke-opacity:1}}@keyframes scan{0%,100%{transform:translateX(-160px);opacity:0}20%,80%{opacity:.45}55%{transform:translateX(1360px)}}@keyframes spark{0%,100%{opacity:.25}50%{opacity:1}}
 </style>
-<rect width="1200" height="360" rx="20" fill="url(#bg)"/>
-<g opacity=".1" stroke="#9BB8D6"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360"/></g>
-<text x="48" y="56" fill="#62E5D6" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">SELECTED ENGINEERING WORK</text>
-<text x="48" y="94" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="27" font-weight="700">Systems, agents &amp; applications</text>
-<g fill="none" stroke="url(#cyan)" stroke-width="1.5" opacity=".55" class="flow">
- <path d="M290 182H360V155H410M290 182H360V265H410M790 155H850V182H910M790 265H850V182H910"/>
-</g>
-<g>
- <rect x="48" y="126" width="242" height="104" rx="12" fill="#0B1A30" stroke="#4CDCCF" stroke-opacity=".75"/>
- <circle cx="76" cy="155" r="8" fill="#54E4D3" filter="url(#g)" class="node"/>
- <text x="96" y="160" fill="#EAF2FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">MULTI-AGENT AI</text>
- <text x="68" y="190" fill="#9EB3CE" font-family="Arial,sans-serif" font-size="13">Research · Retrieval · Orchestration</text>
- <text x="68" y="211" fill="#5FE2D4" font-family="Arial,sans-serif" font-size="11">LANGGRAPH / FASTAPI</text>
- <rect x="410" y="126" width="380" height="104" rx="12" fill="#0B1A30" stroke="#7FA8FF" stroke-opacity=".75"/>
- <circle cx="440" cy="155" r="8" fill="#83A9FF" filter="url(#g)" class="node"/>
- <text x="460" y="160" fill="#EAF2FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">SMART DOCUMENT ANALYZER</text>
- <text x="432" y="190" fill="#9EB3CE" font-family="Arial,sans-serif" font-size="13">Document understanding · Semantic search</text>
- <text x="432" y="211" fill="#83A9FF" font-family="Arial,sans-serif" font-size="11">LANGCHAIN / FAISS / RAG</text>
- <rect x="910" y="126" width="242" height="104" rx="12" fill="#0B1A30" stroke="#D8C18A" stroke-opacity=".75"/>
- <circle cx="938" cy="155" r="8" fill="#D8C18A" filter="url(#g)" class="node"/>
- <text x="958" y="160" fill="#EAF2FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">AI CSV IMPORTER</text>
- <text x="930" y="190" fill="#9EB3CE" font-family="Arial,sans-serif" font-size="13">AI-assisted data mapping</text>
- <text x="930" y="211" fill="#D8C18A" font-family="Arial,sans-serif" font-size="11">NEXT.JS / OPENAI</text>
- <rect x="410" y="252" width="380" height="70" rx="12" fill="#0B1A30" stroke="#4CDCCF" stroke-opacity=".45"/>
- <circle cx="440" cy="287" r="7" fill="#54E4D3" filter="url(#g)" class="node"/>
- <text x="460" y="283" fill="#EAF2FC" font-family="Arial,sans-serif" font-size="15" font-weight="700">BACKEND &amp; PRODUCT ENGINEERING</text>
- <text x="460" y="304" fill="#9EB3CE" font-family="Arial,sans-serif" font-size="12">APIs · SaaS workflows · Databases</text>
-</g>
-<g fill="#5DE5D6"><circle class="node" cx="360" cy="155" r="3"/><circle class="node" cx="360" cy="265" r="3"/><circle class="node" cx="850" cy="182" r="3"/></g>
-<rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#5ADCCD" stroke-opacity=".28"/>
+<rect width="1200" height="360" rx="20" fill="url(#bg)"/><g opacity=".1" stroke="#9BB8D6"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360"/></g>
+<text x="48" y="56" fill="#62E5D6" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4">SELECTED ENGINEERING WORK</text><text x="48" y="94" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="27" font-weight="700">Systems, agents &amp; applications</text>
+<g fill="none" stroke="url(#cyan)" stroke-width="1.7" opacity=".7" class="flow"><path d="M290 182H360V155H410M290 182H360V265H410M790 155H850V182H910M790 265H850V182H910"/></g>
+<g fill="#65E8D8" filter="url(#g)"><circle class="node" cx="360" cy="155" r="4"/><circle class="node" cx="360" cy="265" r="4"/><circle class="node" cx="850" cy="182" r="4"/></g>
+<g><rect class="card" x="48" y="126" width="242" height="104" rx="12" fill="#0B1A30" stroke="#4CDCCF" stroke-width="1.5"/><circle cx="76" cy="155" r="8" fill="#54E4D3" filter="url(#g)" class="node"/><text x="96" y="160" fill="#EAF2FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">MULTI-AGENT AI</text><text x="68" y="190" fill="#9EB3CE" font-family="Arial,sans-serif" font-size="13">Research · Retrieval · Orchestration</text><text x="68" y="211" fill="#5FE2D4" font-family="Arial,sans-serif" font-size="11">LANGGRAPH / FASTAPI</text>
+<rect class="card" x="410" y="126" width="380" height="104" rx="12" fill="#0B1A30" stroke="#7FA8FF" stroke-width="1.5"/><circle cx="440" cy="155" r="8" fill="#83A9FF" filter="url(#g)" class="node"/><text x="460" y="160" fill="#EAF2FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">SMART DOCUMENT ANALYZER</text><text x="432" y="190" fill="#9EB3CE" font-family="Arial,sans-serif" font-size="13">Document understanding · Semantic search</text><text x="432" y="211" fill="#83A9FF" font-family="Arial,sans-serif" font-size="11">LANGCHAIN / FAISS / RAG</text>
+<rect class="card" x="910" y="126" width="242" height="104" rx="12" fill="#0B1A30" stroke="#D8C18A" stroke-width="1.5"/><circle cx="938" cy="155" r="8" fill="#D8C18A" filter="url(#g)" class="node"/><text x="958" y="160" fill="#EAF2FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">AI CSV IMPORTER</text><text x="930" y="190" fill="#9EB3CE" font-family="Arial,sans-serif" font-size="13">AI-assisted data mapping</text><text x="930" y="211" fill="#D8C18A" font-family="Arial,sans-serif" font-size="11">NEXT.JS / OPENAI</text>
+<rect class="card" x="410" y="252" width="380" height="70" rx="12" fill="#0B1A30" stroke="#4CDCCF" stroke-width="1.5"/><circle cx="440" cy="287" r="7" fill="#54E4D3" filter="url(#g)" class="node"/><text x="460" y="283" fill="#EAF2FC" font-family="Arial,sans-serif" font-size="15" font-weight="700">BACKEND &amp; PRODUCT ENGINEERING</text><text x="460" y="304" fill="#9EB3CE" font-family="Arial,sans-serif" font-size="12">APIs · SaaS workflows · Databases</text></g>
+<path class="scan" d="M0 0V360" stroke="#7CF5E8" stroke-width="48" opacity=".05"/><g fill="#D8C18A"><circle class="spark" cx="320" cy="112" r="2"/><circle class="spark" cx="830" cy="112" r="2"/><circle class="spark" cx="870" cy="290" r="2"/></g><rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#5ADCCD" stroke-opacity=".35"/>
 </svg>
