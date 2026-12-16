@@ -1,57 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
-<title id="title">Shivang Sinha technical toolkit</title>
-<desc id="desc">Animated technical skills console showing languages, backend, frontend, AI engineering, databases, cloud and developer tools.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Shivang Sinha's engineering toolkit</title>
+<desc id="desc">A kinetic terminal-inspired skills board. Six technology groups appear as structured code modules with moving highlights and staggered reveal animations.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060D1B"/><stop offset="1" stop-color="#10213A"/></linearGradient>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4BE3D1"/><stop offset="1" stop-color="#779FFF"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080F1D"/><stop offset=".55" stop-color="#101D32"/><stop offset="1" stop-color="#0A1525"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#56E5D5"/><stop offset=".5" stop-color="#8BAAFF"/><stop offset="1" stop-color="#D9C28E"/></linearGradient>
+ <linearGradient id="shine"><stop stop-color="#56E5D5" stop-opacity="0"/><stop offset=".5" stop-color="#56E5D5" stop-opacity=".18"/><stop offset="1" stop-color="#56E5D5" stop-opacity="0"/></linearGradient>
 </defs>
 <style>
- .pulse{animation:pulse 2.7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
- .flow{stroke-dasharray:6 10;animation:flow 10s linear infinite}
- .scan{animation:scan 8s ease-in-out infinite}
- .bar{animation:bar 4s ease-in-out infinite;transform-box:fill-box;transform-origin:left}
- .glow{animation:glow 3s ease-in-out infinite}
- @keyframes pulse{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}
- @keyframes flow{to{stroke-dashoffset:-320}}
- @keyframes scan{0%,100%{transform:translateX(-180px);opacity:0}15%,80%{opacity:.5}55%{transform:translateX(1400px)}}
- @keyframes bar{0%,100%{transform:scaleX(.86);opacity:.55}50%{transform:scaleX(1);opacity:1}}
- @keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}
+ .module{animation:enter .8s ease-out both}
+ .m1{animation-delay:.1s}.m2{animation-delay:.25s}.m3{animation-delay:.4s}.m4{animation-delay:.55s}.m5{animation-delay:.7s}.m6{animation-delay:.85s}
+ .active{animation:active 4s ease-in-out infinite}
+ .cursor{animation:blink 1s steps(2,end) infinite}
+ .ticker{animation:ticker 18s linear infinite}
+ .sweep{animation:sweep 7s ease-in-out infinite}
+ .underline{stroke-dasharray:180;stroke-dashoffset:180;animation:draw 2s ease-out forwards}
+ .m2 .underline{animation-delay:.6s}.m3 .underline{animation-delay:.8s}.m4 .underline{animation-delay:1s}.m5 .underline{animation-delay:1.2s}.m6 .underline{animation-delay:1.4s}
+ @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+ @keyframes active{0%,100%{opacity:.25}50%{opacity:.9}}
+ @keyframes blink{50%{opacity:0}}
+ @keyframes ticker{to{transform:translateX(-50%)}}
+ @keyframes sweep{0%,100%{transform:translateX(-420px);opacity:0}15%,80%{opacity:.8}55%{transform:translateX(1250px)}}
+ @keyframes draw{to{stroke-dashoffset:0}}
 </style>
-<rect width="1200" height="500" rx="22" fill="url(#bg)"/>
-<g stroke="#9BB8D6" opacity=".07"><path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M0 360H1200M0 420H1200M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500M800 0V500M900 0V500M1000 0V500M1100 0V500"/></g>
-<text x="46" y="48" fill="#5DE4D5" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4">ENGINEERING TOOLKIT / SYSTEM CONSOLE</text>
-<text x="46" y="83" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="26" font-weight="700">Tools I use to turn ideas into working software</text>
-<g fill="none" stroke="url(#cyan)" stroke-width="1.4" opacity=".55" class="flow"><path d="M600 118V140M600 140H205V162M600 140H600V162M600 140H995V162M205 274V298M600 274V298M995 274V298"/></g>
-<g>
- <rect x="45" y="112" width="1110" height="34" rx="8" fill="#09172A" stroke="#2B5068"/>
- <circle cx="64" cy="129" r="4" fill="#56E3D4" class="pulse"/><text x="80" y="134" fill="#8FAAC8" font-family="monospace" font-size="12">STACK_PROFILE</text>
- <text x="1080" y="134" fill="#5DE4D5" font-family="monospace" font-size="11" text-anchor="end">STATUS: ACTIVE</text>
+<rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+<path d="M0 86H1200M0 418H1200" stroke="#263B55" stroke-width="1"/>
+<text x="42" y="43" fill="#59E3D4" font-family="monospace" font-size="12" letter-spacing="2">SHIVANG.SINHA / ENGINEERING_STACK</text>
+<text x="42" y="73" fill="#F2F6FF" font-family="Arial,sans-serif" font-size="25" font-weight="700">My tools of the trade<span fill="#5BE5D5">.</span></text>
+<rect x="944" y="25" width="214" height="30" rx="5" fill="#0A1929" stroke="#31516C"/>
+<circle cx="961" cy="40" r="4" fill="#62E5D6"/><text x="974" y="44" fill="#AFC3DA" font-family="monospace" font-size="11">STACK_STATUS: READY</text>
+<g class="module m1">
+ <rect x="42" y="108" width="354" height="126" rx="9" fill="#0C1A2B" stroke="#36516A"/>
+ <rect x="42" y="108" width="4" height="126" rx="2" fill="#D9C28E"/>
+ <text x="62" y="136" fill="#D9C28E" font-family="monospace" font-size="11">01 / CORE LANGUAGES</text>
+ <text x="62" y="174" fill="#F0F4FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">Java  ·  Python</text>
+ <text x="62" y="201" fill="#B6C8DD" font-family="Arial,sans-serif" font-size="14">JavaScript  ·  TypeScript  ·  SQL  ·  C</text>
+ <path class="underline" d="M62 218H354" stroke="#D9C28E" stroke-width="2" fill="none"/>
 </g>
-<g>
- <rect x="45" y="162" width="320" height="112" rx="12" fill="#0B1A30" stroke="#4CDCCF" stroke-opacity=".8"/>
- <circle cx="70" cy="188" r="6" fill="#55E5D4" filter="url(#glow)" class="pulse"/><text x="88" y="193" fill="#F0F5FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">01 / LANGUAGES</text>
- <text x="68" y="226" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">Java · Python · JavaScript</text><text x="68" y="249" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">TypeScript · SQL · C</text>
- <rect x="68" y="260" width="245" height="2" rx="1" fill="#243D56"/><rect x="68" y="260" width="245" height="2" rx="1" fill="url(#cyan)" class="bar"/>
- <rect x="440" y="162" width="320" height="112" rx="12" fill="#0B1A30" stroke="#719FFF" stroke-opacity=".8"/>
- <circle cx="465" cy="188" r="6" fill="#83A9FF" filter="url(#glow)" class="pulse"/><text x="483" y="193" fill="#F0F5FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">02 / BACKEND</text>
- <text x="463" y="226" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">Node.js · Express · FastAPI</text><text x="463" y="249" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">REST APIs · Authentication</text>
- <rect x="463" y="260" width="245" height="2" rx="1" fill="#243D56"/><rect x="463" y="260" width="245" height="2" rx="1" fill="url(#cyan)" class="bar"/>
- <rect x="835" y="162" width="320" height="112" rx="12" fill="#0B1A30" stroke="#D8C18A" stroke-opacity=".8"/>
- <circle cx="860" cy="188" r="6" fill="#D8C18A" filter="url(#glow)" class="pulse"/><text x="878" y="193" fill="#F0F5FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">03 / FRONTEND</text>
- <text x="858" y="226" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">React · Next.js · HTML · CSS</text><text x="858" y="249" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">TypeScript · Tailwind CSS</text>
- <rect x="858" y="260" width="245" height="2" rx="1" fill="#243D56"/><rect x="858" y="260" width="245" height="2" rx="1" fill="url(#cyan)" class="bar"/>
- <rect x="45" y="298" width="540" height="112" rx="12" fill="#0B1A30" stroke="#4CDCCF" stroke-opacity=".7"/>
- <circle cx="70" cy="324" r="6" fill="#55E5D4" filter="url(#glow)" class="pulse"/><text x="88" y="329" fill="#F0F5FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">04 / AI ENGINEERING</text>
- <text x="68" y="362" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">LangChain · LangGraph · RAG</text><text x="68" y="385" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">FAISS · OpenAI API · Agent workflows</text>
- <rect x="615" y="298" width="260" height="112" rx="12" fill="#0B1A30" stroke="#719FFF" stroke-opacity=".7"/>
- <circle cx="640" cy="324" r="6" fill="#83A9FF" filter="url(#glow)" class="pulse"/><text x="658" y="329" fill="#F0F5FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">05 / DATA</text>
- <text x="638" y="362" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">PostgreSQL · MySQL</text><text x="638" y="385" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">MongoDB</text>
- <rect x="905" y="298" width="250" height="112" rx="12" fill="#0B1A30" stroke="#D8C18A" stroke-opacity=".7"/>
- <circle cx="930" cy="324" r="6" fill="#D8C18A" filter="url(#glow)" class="pulse"/><text x="948" y="329" fill="#F0F5FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">06 / CLOUD &amp; TOOLS</text>
- <text x="928" y="362" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">AWS · Docker · Git</text><text x="928" y="385" fill="#C5D4E8" font-family="Arial,sans-serif" font-size="14">GitHub Actions · Postman</text>
+<g class="module m2">
+ <rect x="423" y="108" width="354" height="126" rx="9" fill="#0C1A2B" stroke="#36516A"/>
+ <rect x="423" y="108" width="4" height="126" rx="2" fill="#58E3D3"/>
+ <text x="443" y="136" fill="#58E3D3" font-family="monospace" font-size="11">02 / BACKEND SYSTEMS</text>
+ <text x="443" y="174" fill="#F0F4FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">Node.js  ·  Express</text>
+ <text x="443" y="201" fill="#B6C8DD" font-family="Arial,sans-serif" font-size="14">FastAPI  ·  REST APIs  ·  Auth</text>
+ <path class="underline" d="M443 218H735" stroke="#58E3D3" stroke-width="2" fill="none"/>
 </g>
-<text x="46" y="458" fill="#718BAA" font-family="monospace" font-size="11">LANGUAGES → SERVICES → INTERFACES → INTELLIGENCE → DATA → DELIVERY</text>
-<path class="scan" d="M0 0V500" stroke="#7CF5E8" stroke-width="55" opacity=".05"/>
-<rect x="1" y="1" width="1198" height="498" rx="21" fill="none" stroke="#76D8D0" stroke-opacity=".32"/>
+<g class="module m3">
+ <rect x="804" y="108" width="354" height="126" rx="9" fill="#0C1A2B" stroke="#36516A"/>
+ <rect x="804" y="108" width="4" height="126" rx="2" fill="#83A7FF"/>
+ <text x="824" y="136" fill="#83A7FF" font-family="monospace" font-size="11">03 / FRONTEND EXPERIENCE</text>
+ <text x="824" y="174" fill="#F0F4FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">React  ·  Next.js</text>
+ <text x="824" y="201" fill="#B6C8DD" font-family="Arial,sans-serif" font-size="14">HTML  ·  CSS  ·  Tailwind  ·  TS</text>
+ <path class="underline" d="M824 218H1116" stroke="#83A7FF" stroke-width="2" fill="none"/>
+</g>
+<g class="module m4">
+ <rect x="42" y="253" width="354" height="126" rx="9" fill="#0C1A2B" stroke="#36516A"/>
+ <rect x="42" y="253" width="4" height="126" rx="2" fill="#58E3D3"/>
+ <text x="62" y="281" fill="#58E3D3" font-family="monospace" font-size="11">04 / APPLIED AI</text>
+ <text x="62" y="319" fill="#F0F4FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">LangChain  ·  LangGraph</text>
+ <text x="62" y="346" fill="#B6C8DD" font-family="Arial,sans-serif" font-size="14">RAG  ·  FAISS  ·  OpenAI API</text>
+ <path class="underline" d="M62 363H354" stroke="#58E3D3" stroke-width="2" fill="none"/>
+</g>
+<g class="module m5">
+ <rect x="423" y="253" width="354" height="126" rx="9" fill="#0C1A2B" stroke="#36516A"/>
+ <rect x="423" y="253" width="4" height="126" rx="2" fill="#83A7FF"/>
+ <text x="443" y="281" fill="#83A7FF" font-family="monospace" font-size="11">05 / DATA LAYER</text>
+ <text x="443" y="319" fill="#F0F4FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">PostgreSQL  ·  MySQL</text>
+ <text x="443" y="346" fill="#B6C8DD" font-family="Arial,sans-serif" font-size="14">MongoDB</text>
+ <path class="underline" d="M443 363H735" stroke="#83A7FF" stroke-width="2" fill="none"/>
+</g>
+<g class="module m6">
+ <rect x="804" y="253" width="354" height="126" rx="9" fill="#0C1A2B" stroke="#36516A"/>
+ <rect x="804" y="253" width="4" height="126" rx="2" fill="#D9C28E"/>
+ <text x="824" y="281" fill="#D9C28E" font-family="monospace" font-size="11">06 / CLOUD &amp; DELIVERY</text>
+ <text x="824" y="319" fill="#F0F4FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">AWS  ·  Docker  ·  Git</text>
+ <text x="824" y="346" fill="#B6C8DD" font-family="Arial,sans-serif" font-size="14">GitHub Actions  ·  Postman</text>
+ <path class="underline" d="M824 363H1116" stroke="#D9C28E" stroke-width="2" fill="none"/>
+</g>
+<rect class="sweep" x="0" y="95" width="95" height="300" fill="url(#shine)"/>
+<rect x="42" y="393" width="1116" height="14" rx="4" fill="#071321" stroke="#2B435D"/>
+<text x="55" y="403" fill="#7894B4" font-family="monospace" font-size="9">ENVIRONMENT READY</text>
+<g class="ticker"><text x="300" y="403" fill="#5FE1D3" font-family="monospace" font-size="9">JAVA / PYTHON / TYPESCRIPT / FASTAPI / LANGGRAPH / POSTGRESQL / AWS / DOCKER / </text><text x="300" y="403" dx="570" fill="#5FE1D3" font-family="monospace" font-size="9">JAVA / PYTHON / TYPESCRIPT / FASTAPI / LANGGRAPH / POSTGRESQL / AWS / DOCKER / </text></g>
+<rect class="sweep" x="0" y="0" width="60" height="430" fill="#71EADD" opacity=".035"/>
+<rect x="1" y="1" width="1198" height="428" rx="21" fill="none" stroke="#6BCFC8" stroke-opacity=".28"/>
 </svg>
