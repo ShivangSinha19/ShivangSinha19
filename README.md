@@ -77,14 +77,20 @@ Worked on backend APIs, AI automation, RAG applications, and cloud deployment.
 
 ## My toolkit
 
-| Area | Technologies |
+<div align="center">
+<img src="assets/skills-console.svg" width="100%" alt="Animated technical toolkit console showing languages, backend, frontend, AI engineering, databases, cloud and developer tools" />
+</div>
+
+I work across the stack, with a particular focus on backend systems, product development and applied AI.
+
+| Focus area | Technologies |
 |---|---|
 | Languages | Java, Python, JavaScript, TypeScript, SQL, C |
 | Backend | Node.js, Express, FastAPI, REST APIs |
 | Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
 | AI engineering | LangChain, LangGraph, RAG, FAISS, OpenAI API |
 | Databases | PostgreSQL, MySQL, MongoDB |
-| Cloud and developer tools | AWS, Docker, Git, GitHub Actions, Postman |
+| Cloud & tools | AWS, Docker, Git, GitHub Actions, Postman |
 
 ## Learning milestones
 
