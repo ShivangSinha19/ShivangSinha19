@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/animated-profile.svg" width="100%" alt="Shivang Sinha | Backend engineering, full-stack products and AI workflows" />
+<img src="assets/animated-intro.svg" width="100%" alt="Shivang Sinha | Backend engineering, full-stack products and applied AI" />
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-0B1933?style=flat-square&logo=vercel&logoColor=61E6D8)](https://shivang-sinha-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0B1933?style=flat-square&logo=linkedin&logoColor=61E6D8)](https://www.linkedin.com/in/shivang-sinha-cse/)
