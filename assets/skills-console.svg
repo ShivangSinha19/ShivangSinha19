@@ -12,14 +12,12 @@
  .active{animation:active 4s ease-in-out infinite}
  .cursor{animation:blink 1s steps(2,end) infinite}
  .ticker{animation:ticker 18s linear infinite}
- .sweep{animation:sweep 7s ease-in-out infinite}
  .underline{stroke-dasharray:180;stroke-dashoffset:180;animation:draw 2s ease-out forwards}
  .m2 .underline{animation-delay:.6s}.m3 .underline{animation-delay:.8s}.m4 .underline{animation-delay:1s}.m5 .underline{animation-delay:1.2s}.m6 .underline{animation-delay:1.4s}
  @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
  @keyframes active{0%,100%{opacity:.25}50%{opacity:.9}}
  @keyframes blink{50%{opacity:0}}
  @keyframes ticker{to{transform:translateX(-50%)}}
- @keyframes sweep{0%,100%{transform:translateX(-420px);opacity:0}15%,80%{opacity:.8}55%{transform:translateX(1250px)}}
  @keyframes draw{to{stroke-dashoffset:0}}
 </style>
 <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
@@ -76,10 +74,10 @@
  <text x="824" y="346" fill="#B6C8DD" font-family="Arial,sans-serif" font-size="14">GitHub Actions  ·  Postman</text>
  <path class="underline" d="M824 363H1116" stroke="#D9C28E" stroke-width="2" fill="none"/>
 </g>
-<rect class="sweep" x="0" y="95" width="95" height="300" fill="url(#shine)"/>
+
 <rect x="42" y="393" width="1116" height="14" rx="4" fill="#071321" stroke="#2B435D"/>
 <text x="55" y="403" fill="#7894B4" font-family="monospace" font-size="9">ENVIRONMENT READY</text>
 <g class="ticker"><text x="300" y="403" fill="#5FE1D3" font-family="monospace" font-size="9">JAVA / PYTHON / TYPESCRIPT / FASTAPI / LANGGRAPH / POSTGRESQL / AWS / DOCKER / </text><text x="300" y="403" dx="570" fill="#5FE1D3" font-family="monospace" font-size="9">JAVA / PYTHON / TYPESCRIPT / FASTAPI / LANGGRAPH / POSTGRESQL / AWS / DOCKER / </text></g>
-<rect class="sweep" x="0" y="0" width="60" height="430" fill="#71EADD" opacity=".035"/>
+
 <rect x="1" y="1" width="1198" height="428" rx="21" fill="none" stroke="#6BCFC8" stroke-opacity=".28"/>
 </svg>
