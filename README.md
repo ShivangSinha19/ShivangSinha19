@@ -12,11 +12,26 @@
 
 ## The person behind the commits
 
-I'm a Computer Science graduate based in Bengaluru, India. I enjoy building software that connects the dots between a useful idea and a working product.
+<img align="right" src="assets/profile-photo.webp" width="168" alt="Portrait of Shivang Sinha" />
 
-My work sits at the intersection of **backend engineering, full-stack product development, and applied AI**. I like understanding how the pieces fit together: how an API is designed, how data moves through a system, how a user experiences a feature, and where automation can make a process better.
+I'm a Computer Science graduate based in Bengaluru, India, drawn to the space where **thoughtful engineering meets useful experiences**.
 
-I'm especially interested in AI agents and practical AI systems, not just as demos, but as features that can work alongside real applications.
+I enjoy taking a problem apart, understanding the workflow behind it, and building a solution that feels coherent from the first click to the data layer underneath. That often means moving between backend APIs, databases, frontend interactions, and the little details that make a product easier to use.
+
+These days, my work is centred on **backend engineering, full-stack product development, and applied AI**. I'm particularly curious about AI agents and automation: how they can move beyond isolated demos and become dependable parts of real applications.
+
+Outside the immediate task, I like exploring new technologies, understanding how things work under the hood, and learning by building. I value practical problem-solving, clear system design, and software that earns its place in someone's workflow.
+
+<div align="left">
+
+**What I bring to a build**
+
+- **A product mindset:** I think about the user journey as well as the implementation.
+- **End-to-end curiosity:** I like following a feature across UI, API, database, and integrations.
+- **An automation instinct:** I look for repetitive work that can be made simpler and more reliable.
+- **A builder's learning loop:** Explore, prototype, test, refine, and keep improving.
+
+</div>
 
 ## Current focus
 
