@@ -3,20 +3,14 @@
 <desc id="desc">A kinetic terminal-inspired skills board. Six technology groups appear as structured code modules with moving highlights and staggered reveal animations.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080F1D"/><stop offset=".55" stop-color="#101D32"/><stop offset="1" stop-color="#0A1525"/></linearGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#56E5D5"/><stop offset=".5" stop-color="#8BAAFF"/><stop offset="1" stop-color="#D9C28E"/></linearGradient>
- <linearGradient id="shine"><stop stop-color="#56E5D5" stop-opacity="0"/><stop offset=".5" stop-color="#56E5D5" stop-opacity=".18"/><stop offset="1" stop-color="#56E5D5" stop-opacity="0"/></linearGradient>
 </defs>
 <style>
  .module{animation:enter .8s ease-out both}
  .m1{animation-delay:.1s}.m2{animation-delay:.25s}.m3{animation-delay:.4s}.m4{animation-delay:.55s}.m5{animation-delay:.7s}.m6{animation-delay:.85s}
- .active{animation:active 4s ease-in-out infinite}
- .cursor{animation:blink 1s steps(2,end) infinite}
  .ticker{animation:ticker 18s linear infinite}
  .underline{stroke-dasharray:180;stroke-dashoffset:180;animation:draw 2s ease-out forwards}
  .m2 .underline{animation-delay:.6s}.m3 .underline{animation-delay:.8s}.m4 .underline{animation-delay:1s}.m5 .underline{animation-delay:1.2s}.m6 .underline{animation-delay:1.4s}
  @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
- @keyframes active{0%,100%{opacity:.25}50%{opacity:.9}}
- @keyframes blink{50%{opacity:0}}
  @keyframes ticker{to{transform:translateX(-50%)}}
  @keyframes draw{to{stroke-dashoffset:0}}
 </style>
