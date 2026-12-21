@@ -23,6 +23,9 @@
  @keyframes dash{to{stroke-dashoffset:-260}} @keyframes flicker{0%,100%{opacity:.45}50%{opacity:1}}
  @keyframes ring{0%,100%{opacity:.25;transform:scale(.94)}50%{opacity:.75;transform:scale(1.04)}}
  @keyframes trail{to{stroke-dashoffset:-180}}
+ @media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+ }
 </style>
 <rect width="1000" height="340" rx="22" fill="url(#bg)"/><rect width="1000" height="340" rx="22" fill="url(#grid)"/>
 <circle cx="810" cy="170" r="230" fill="url(#aura)"/><circle cx="810" cy="170" r="170" fill="none" stroke="#48E4D2" stroke-opacity=".09" stroke-width="25" filter="url(#soft)"/>
