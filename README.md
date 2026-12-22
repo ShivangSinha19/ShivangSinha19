@@ -51,7 +51,7 @@ Outside the immediate task, I like exploring new technologies, understanding how
 ## Selected engineering projects
 
 <div align="center">
-<img src="assets/project-showcase.svg" width="100%" alt="Animated overview of selected engineering projects" />
+<img src="assets/project-showcase.svg" width="100%" alt="Project map connecting a multi-agent AI research assistant, a RAG-based document analyzer, an AI-assisted CSV importer, and backend product engineering workflows" />
 </div>
 
 ### AI, agents and intelligent workflows
