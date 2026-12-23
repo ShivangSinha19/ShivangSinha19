@@ -81,7 +81,7 @@ Java · MySQL · Hibernate
 ## Experience
 
 <div align="center">
-<img src="assets/career-timeline.svg" width="100%" alt="Career timeline: SuprMentr Technologies, January to May 2026; Upstars Softech, October 2026 to present." />
+<img src="assets/career-timeline.svg" width="100%" alt="Career timeline showing SuprMentr Technologies, AI and Cloud Computing Intern, January to May 2026, followed by Upstars Softech, AI Agent and API Development Intern, October 2026 to present." />
 </div>
 
 **AI Agent & API Development Intern · Upstars Softech Pvt Ltd**  
