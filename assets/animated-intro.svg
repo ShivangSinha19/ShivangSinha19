@@ -26,6 +26,9 @@
  @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
  }
+ @media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+ }
 </style>
 <rect width="1000" height="340" rx="22" fill="url(#bg)"/><rect width="1000" height="340" rx="22" fill="url(#grid)"/>
 <circle cx="810" cy="170" r="230" fill="url(#aura)"/><circle cx="810" cy="170" r="170" fill="none" stroke="#48E4D2" stroke-opacity=".09" stroke-width="25" filter="url(#soft)"/>
